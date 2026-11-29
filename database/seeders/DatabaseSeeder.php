@@ -248,5 +248,7 @@ Staff: check-in and session updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
